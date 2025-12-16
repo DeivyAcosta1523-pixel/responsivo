@@ -1,0 +1,135 @@
+body { 
+  font-family: Arial, sans-serif; 
+  background-color: lightblue; 
+  font-size: 1rem; 
+  margin: 0; 
+  padding: 0; 
+}
+
+header { 
+  background: navy; 
+  color: white; 
+  padding: 1em; 
+  text-align: center;
+}
+
+nav ul { 
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+  display: flex; 
+  flex-direction: column;  
+}
+
+nav li { 
+  padding: 0.5em; 
+  text-align: center; 
+}
+
+.galeria { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+   gap: 10px; 
+   padding: 10px; 
+}
+
+.galeria img { 
+  width: 100%; 
+  height: auto; 
+}
+
+.tarjetas { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+  padding: 10px; 
+}
+
+.tarjeta { 
+  border: 1px solid #ccc; 
+  padding: 1em; 
+  background: white; 
+}
+
+form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+  padding: 10px; 
+}
+
+input, textarea { 
+  padding: 0.5em; 
+  font-size: 1em; 
+} 
+
+
+@media print { body { 
+  background: white; 
+  color: black; 
+  font-size: 12pt; 
+  } 
+ nav, .galeria, .tarjetas { 
+  display: none; 
+ } 
+}
+
+
+@media (min-width: 768px) { 
+  body { 
+    background-color: lightgreen;  
+    font-size: 1.1rem; 
+  } 
+  nav ul { 
+    flex-direction: row; 
+  } 
+  .galeria { 
+    grid-template-columns: repeat(2, 1fr); 
+  } 
+  .tarjetas { 
+    flex-direction: row; 
+  } 
+}
+
+@media (min-width: 992px) { 
+  body { 
+    background-color: lightyellow; 
+    font-size: 1.2rem; 
+  } 
+  .galeria { 
+    grid-template-columns: repeat(3, 1fr); 
+  } 
+}
+
+@media (min-width: 1200px) { 
+  body { background-color: lightcoral; 
+    font-size: 1.3rem; 
+  } 
+  .galeria { 
+    grid-template-columns: repeat(4, 1fr); 
+  } 
+}
+
+@media (max-width: 767px) { 
+  .desktop-first { 
+    display: none; 
+ } 
+}
+
+.imagen-responsive { 
+  background-image: url('goku-small.jpg'); 
+  background-size: cover; 
+  height: 200px; 
+}
+
+@media (min-width: 768px) { 
+  .imagen-responsive { 
+    background-image: url('goku-medium.jpg'); 
+  } 
+}
+
+@media (min-width: 1200px) { 
+  .imagen-responsive { 
+    background-image: url('goku-large.jpg'); 
+  } 
+}
